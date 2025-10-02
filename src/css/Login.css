@@ -1,0 +1,15 @@
+#card{
+    position: absolute;
+    height: 400px;
+    width: 500px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+/* #text{
+    color: rgb(254, 252, 252);
+} */
